@@ -27,9 +27,8 @@ CO_PROJECT/
 ├── SimpleAssembler/Assembler.py  # Assembly → binary
 ├── SimpleSimulator/Simulator.py  # Binary execution + trace
 ├── main.py                       # Run a test case end to end
-├── automatedTesting/             # Test cases and expected outputs
+├── tests/                        # Test cases and expected outputs
 ├── src/                          # Automated graders (AssemblerGrader.py, SimulatorGrader.py)
-├── run_tests.py                  # Test runner
 └── readme.txt                    # Original course instructions
 ```
 
@@ -62,14 +61,12 @@ python main.py
 
 ## Testing
 
-The `automatedTesting/` folder holds the test inputs and expected outputs, and `src/` contains the graders:
+The `tests/` folder holds the test inputs and expected outputs, and `src/` contains the graders:
 
 ```bash
 python src/AssemblerGrader.py
 python src/SimulatorGrader.py
 ```
-
-`run_tests.py` runs the test suite and compares actual output with the expected output for each case.
 
 ## Notes
 
