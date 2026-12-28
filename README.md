@@ -76,3 +76,18 @@ python src/SimulatorGrader.py
 ## Author
 
 Built by [Aditya Kamble](https://github.com/adityabkamble) as a Computer Organisation course project.
+
+## Architecture
+
+`assembly → assembler (parse, resolve labels, encode 32-bit instructions) → binary → simulator (registers, flags, memory, step-by-step state trace)`
+
+## Differentiator
+
+This is the CS-fundamentals project in the portfolio: it shows instruction encoding, register/memory modelling and error handling rather than web or AI frameworks.
+
+## Limitations
+
+- Course project scoped to the SimpleRISC ISA taught in class; not a general-purpose assembler.
+- Command-line tools only — no live demo, GUI or CI workflow.
+- Verification uses the supplied automated grader cases in this repository rather than a unit-test suite.
+- Renamed from `CO_PROJECT` to `simplerisc-assembler-simulator`; old GitHub links redirect to the new name.
