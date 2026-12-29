@@ -1,6 +1,6 @@
 # Runs automated tests for assembler and simulator
 
-import sys
+import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 from colors import bcolors
 from AsmGrader import AsmGrader
 from SimGrader import SimGrader
@@ -12,7 +12,7 @@ GRADE_ASSEMBLER = True
 GRADE_SIMULATOR = True
 
 def printHelp():
-	print('----Please enter in correct format----')
+	print('Usage: python3 main.py [--verbose] [--no-asm] [--no-sim] --linux|--windows')
 	print("--verbose for verbose output")
 	print("--no-asm to not grade assembler")
 	print("--no-sim to not grade simulator")
